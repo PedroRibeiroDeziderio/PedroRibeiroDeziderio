@@ -1,16 +1,13 @@
-## Hi there 👋
+Olá! Sou Pedro 
+Desenvolvedor de sistemas | Estudante de ADS
 
-<!--
-**PedroRibeiroDeziderio/PedroRibeiroDeziderio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Estudante de Desenvolvimento de Sistemas
+- Interessado em Python, FastAPI e JavaScript
+- Aprendendo desenvolvimento back-end
+- Desenvolvendo sistemas para aprimorar minhas habilidades
 
-Here are some ideas to get you started:
+Tecnologias:
+Python, FastAPI, MySQL, JavaScript, HTML, CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projetos em destaque:
+Sistema CRUD com Python, FastAPI e MySQL
